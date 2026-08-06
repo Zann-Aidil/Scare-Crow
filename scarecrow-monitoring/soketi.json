@@ -1,0 +1,31 @@
+{
+    "debug": true,
+    "host": "0.0.0.0",
+    "port": 6001,
+    "appManager": {
+        "driver": "array",
+        "options": {
+            "apps": [
+                {
+                    "id": "scarecrow-app",
+                    "key": "scarecrow-key",
+                    "secret": "scarecrow-secret",
+                    "webhooks": [],
+                    "maxConnections": 100,
+                    "enableClientMessages": false,
+                    "enabled": true,
+                    "channels": {
+                        "maxSize": 200
+                    }
+                }
+            ]
+        }
+    },
+    "channelManagers": {
+        "driver": "memory"
+    },
+    "httpApi": {
+        "enabled": true,
+        "prefix": "/apps"
+    }
+}
